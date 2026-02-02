@@ -1,0 +1,67 @@
+.card {
+  height: 500px;
+  /* background-color: yellow; */
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* position: relative; */
+}
+.card img {
+  height: 200px;
+}
+
+.card h2 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.buttons {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.yes {
+  background-color: green;
+  /* position: absolute; */
+  /* left: 50px; */
+  cursor: pointer;
+}
+
+.No {
+  background-color: red;
+  position: relative;
+  /* right: -50px; */
+  /* transition: all 0.5s linear; */
+  opacity: 0;
+}
+.Noo {
+  background-color: red;
+  cursor: pointer;
+  position: absolute;
+  /* right: -50px; */
+  /* transition: all 0.5s linear; */
+  /* opacity: 0; */
+  /* outline: 10px solid green */
+}
+
+button {
+  height: 50px;
+  width: 150px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 24px;
+}
+
+
+.warning{
+  font-size: 2rem;
+  text-align: center;
+}
