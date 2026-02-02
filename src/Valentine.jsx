@@ -45,7 +45,7 @@ const Valentine = () => {
           src={yes ? secondImage : firstImage}
           alt="will you be my valentine"
         />
-        <h2>{yes ? "Ok yay!!!" : "Hello! Will you be my Valentine?"}</h2>
+        <h2>{yes ? "I lOVE YOU. You have my HEART!!" : "Hi baby, Buttercup this side, Will you be my Valentine?"}</h2>
 
         {yes ? (
           ""
@@ -91,4 +91,6 @@ const Valentine = () => {
   );
 };
 
-export default Valentine;
+export default Valentine ;
+
+
